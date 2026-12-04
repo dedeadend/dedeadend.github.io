@@ -19,7 +19,7 @@ export const apps = [
     featured: true,
     github: 'https://github.com/dedeadend/KillMyApps',
     download: 'https://github.com/dedeadend/KillMyApps/releases/latest',
-    version: 'v1.6',
+    version: 'v1.7',
     minAndroid: 'Android 9.0+',
     license: 'GPL-3.0',
     tags: ['Android', 'Root', 'Shizuku', 'Open Source']
@@ -40,7 +40,7 @@ export const projects = [
 
 export const projectDetails = {
   dterminal: {
-    eyebrow: 'Android Tool · Terminal', title: 'DTerminal', version: 'v2.0', github: 'https://github.com/dedeadend/DTerminal', releases: 'https://github.com/dedeadend/DTerminal/releases',
+    eyebrow: 'Android Tool · Terminal', title: 'DTerminal', version: 'v2.1', github: 'https://github.com/dedeadend/DTerminal', releases: 'https://github.com/dedeadend/DTerminal/releases',
     summary: 'An Android terminal with native shell execution and an embedded Python runtime.',
     overview: 'DTerminal is an Android terminal for developers and power users who need shell access and Python without moving to a separate environment. It combines command execution, history, script storage, and an embedded Python runtime in a single application.',
     problem: 'Android exposes a shell, but using it as a small development environment often means combining a terminal, a script store, and a separate Python setup. DTerminal brings those pieces into an Android-native workflow.',
@@ -53,13 +53,14 @@ export const projectDetails = {
     architecture: 'The project uses Clean Architecture with an MVI and Unidirectional Data Flow approach. Hilt handles dependency injection, while Coroutines and Flow coordinate asynchronous shell, database, and runtime operations.',
     system: 'DTerminal sits close to the Android shell rather than treating command execution as an ordinary application API. Process handling, threading, lifecycle, and privileged access are therefore part of the design.',
     releaseHistory: [
+      ['v2.1', 'Added pip update for individual or all installed packages, smart version checks, SHA-256 integrity verification, safe wheel extraction, path validation, rollback on failed package operations, safer uninstallation, improved Python output streaming, batched terminal log updates, UI and navigation refinements, and updated SDK, Gradle, Kotlin, and Chaquopy dependencies.'],
       ['v2.0', 'Embedded Python 3.13, added the native py command, external Python script execution, multi-line text selection, expanded custom commands, MVI migration, and Android 11 minimum support.'],
       ['v1.2', 'Added the def value to the font command, updated the GitHub repository link, and reduced terminal log spacing.'],
       ['v1.1', 'Refined the terminal workflow and addressed fixes following the initial release.']
     ]
   },
   evilfont: {
-    eyebrow: 'System Module · Root', title: 'EvilFont', version: 'v2.1', github: 'https://github.com/dedeadend/EvilFont', releases: 'https://github.com/dedeadend/EvilFont/releases',
+    eyebrow: 'System Module · Root', title: 'EvilFont', version: 'v2.2', github: 'https://github.com/dedeadend/EvilFont', releases: 'https://github.com/dedeadend/EvilFont/releases',
     summary: 'A font and emoji module for rooted Android devices, supporting Magisk, KernelSU, and APatch.',
     overview: 'EvilFont lets rooted Android users customize system fonts and emoji with an interactive installer. It focuses on a small set of visual resources and keeps the selection process inside the module installation flow.',
     problem: 'Changing system fonts and emoji can involve manual resource replacement and repeated setup. EvilFont packages the available resources into a guided installer so the user can choose what to apply during installation.',
@@ -67,11 +68,12 @@ export const projectDetails = {
       ['Interactive installer', 'Use the device volume keys to move through the installer and confirm selections without relying on a keyboard or touch input.'],
       ['Multiple root platforms', 'Support Magisk, KernelSU, and APatch for different rooted Android environments.'],
       ['Modular selection', 'Choose a font, an Apple emoji pack, or both in the same installation flow.'],
-      ['Curated resources', 'Include 14 Persian and Arabic font variants together with iOS 18.4 and macOS 26 Apple emoji packs.']
+      ['Curated resources', 'Choose from a growing collection of Persian and Arabic fonts, plus Apple emoji packs based on iOS 18.4 and iOS 26.4.']
     ],
     architecture: 'The installer keeps the selection logic in the module setup flow instead of requiring a separate application UI. Volume-key navigation makes the same interaction available on devices where keyboard input is not practical.',
     system: 'EvilFont works through the root module layer and applies the selected font and emoji resources to the Android environment. Reinstalling the module lets the user make a different selection later.',
     releaseHistory: [
+      ['v2.2', 'Added Dastkhat_Diamond and Dastkhat_Round fonts and a stable iOS 26.4 emoji pack. Improved installer efficiency by extracting only selected resources and cleaning previous installation files; removed the macOS 26 emoji pack due to display issues.'],
       ['v2.1', 'Added Vazirmatn_Round_Dots, updated Vazirmatn font files, and updated the macOS 26 emoji pack.'],
       ['v2.0', 'Added the interactive installer, 13 open-source fonts, iOS 18.4 and macOS 26 emoji packs, modular selection, and replaced the legacy single-font pack.'],
       ['v1.2', 'Optimized font files and removed unnecessary module files.'],
