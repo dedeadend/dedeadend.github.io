@@ -14,7 +14,7 @@ export const apps = [
     slug: 'killmyapps',
     name: 'KillMyApps',
     tagline: 'A focused Android utility for terminating selected applications.',
-    description: 'KillMyApps provides a direct way to terminate selected Android applications through Root or Shizuku. The project is intentionally centered on process termination, with filtering, automation, widgets, and Quick Settings built around the same workflow.',
+    description: 'KillMyApps is an Android utility for terminating running apps through Root, Shizuku, or Shizuku+. It offers kill levels, automation, backup and restore, widgets, Quick Settings tiles, and launcher shortcuts.',
     status: 'Active',
     featured: true,
     github: 'https://github.com/dedeadend/KillMyApps',
@@ -28,7 +28,7 @@ export const apps = [
 
 export const projects = [
   {
-    slug: 'killmyapps', name: 'KillMyApps', description: 'A focused Android utility for terminating selected applications through Root or Shizuku.', href: '/projects/killmyapps/', external: false, featured: true, status: 'Active', category: 'Android Utility', github: 'https://github.com/dedeadend/KillMyApps', tags: ['Android', 'Root', 'Shizuku', 'Open Source']
+    slug: 'killmyapps', name: 'KillMyApps', description: 'Terminate running Android apps through Root, Shizuku, or Shizuku+, with automation, backup and restore, widgets, and quick actions.', href: '/projects/killmyapps/', external: false, featured: true, status: 'Active', category: 'Android Utility', github: 'https://github.com/dedeadend/KillMyApps', tags: ['Android', 'Root', 'Shizuku', 'Open Source']
   },
   {
     slug: 'dterminal', name: 'DTerminal', description: 'An Android terminal with native shell execution and an embedded Python runtime.', href: '/projects/dterminal/', external: false, featured: false, status: 'Active', category: 'Android Tool', github: 'https://github.com/dedeadend/DTerminal', tags: ['Android', 'Python', 'Compose', 'Terminal']
